@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mr. Dhakal | Official Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: #eee9df;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    background: #b18a43;
+    opacity: .09;
+    filter: blur(150px);
+    border-radius: 50%;
+    top: 10%;
+    right: -180px;
+    pointer-events: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 8%;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+    color: #d7b477;
+}
+
+.nav-text {
+    color: #aaa49a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.hero {
+    min-height: 78vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+}
+
+.eyebrow {
+    color: #c8a66d;
+    font-size: 10px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    font-size: clamp(55px, 13vw, 110px);
+    letter-spacing: 5px;
+    line-height: 1.05;
+}
+
+h1 span {
+    color: #d4b174;
+}
+
+.line {
+    width: 65px;
+    height: 1px;
+    background: #c6a36a;
+    margin: 28px auto;
+}
+
+.subtitle {
+    color: #aaa49a;
+    font-size: 12px;
+    letter-spacing: 3px;
+    line-height: 2;
+}
+
+.description {
+    max-width: 420px;
+    color: #88847e;
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 24px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 38px;
+    padding: 13px 30px;
+    border: 1px solid #b99a64;
+    color: #d9bb83;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #c7a66b;
+    color: #090909;
+}
+
+.bottom {
+    text-align: center;
+    padding: 20px;
+    color: #68635b;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+@media(max-width:500px) {
+    nav {
+        padding: 23px 6%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-text {
+        font-size: 8px;
+    }
+
+    h1 {
+        letter-spacing: 2px;
+    }
+}
+  .profile-image {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 25px;
+    border: 2px solid #c9a45c;
+}
+  
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    h1 {
+        font-size: 36px !important;
+    }
+
+    h2 {
+        font-size: 28px !important;
+    }
+
+    section {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    nav a {
+        font-size: 10px !important;
+    }
+
+    nav div {
+        gap: 12px !important;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+h
+<nav style="
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:rgba(8,8,8,0.96);
+    border-bottom:1px solid #59482c;
+    padding:18px 12px;
+    text-align:center;
+">
+    <div style="
+        color:#c9a45c;
+        font-family:Georgia,serif;
+        font-size:21px;
+        letter-spacing:3px;
+        margin-bottom:15px;
+    ">MR. DHAKAL</div>
+
+    <div style="
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:18px;
+    ">
+        <a href="#" style="color:#c9a45c;text-decoration:none;font-size:12px;">HOME</a>
+        <a href="#about" style="color:#c9a45c;text-decoration:none;font-size:12px;">ABOUT</a>
+        <a href="#journey" style="color:#c9a45c;text-decoration:none;font-size:12px;">JOURNEY</a>
+        <a href="#achievements" style="color:#c9a45c;text-decoration:none;font-size:12px;">ACHIEVEMENTS</a>
+        <a href="#jayverse-poetry" style="color:#c9a45c;text-decoration:none;font-size:12px;">JAYVERSE</a>
+        <a href="#contact" style="color:#c9a45c;text-decoration:none;font-size:12px;">CONTACT</a>
+    </div>
+</nav>
+
+<nav>
+    <div class="logo">MR. DHAKAL.</div>
+    <div class="nav-text">PERSONAL PORTFOLIO</div>
+</nav>
+
+<main class="hero">
+
+    <div class="eyebrow">
+        A Journey of Ideas & Creation
+    </div>
+
+    <h1>
+        JAY PRASAD<br>
+        <span>DHAKAL.</span>
+    </h1>
+
+    <div class="line"></div>
+
+    <div class="subtitle">
+        EDUCATION · TECHNOLOGY · CREATIVITY
+    </div>
+
+    <p class="description">
+        Exploring possibilities through knowledge,
+        artificial intelligence, entrepreneurship
+        and the art of expression.
+    </p>
+
+    <a href="#about" class="button">
+        EXPLORE MY WORLD
+    </a>
+
+</main>  
+ 
+<section id="about" style="
+    padding: 80px 25px;
+    text-align: center;
+    background: #090909;
+    color: #eee9df;
+">
+    <div style="
+        color: #b18a43;
+        letter-spacing: 4px;
+        margin-bottom: 18px;
+
+      
+    ">ABOUT ME</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 34px;
+        margin-bottom: 25px;
+    ">The Person Behind The Vision</h2>
+<img src="images/jay-portrait.png"
+     alt="Mr. Dhakal"
+     class="profile-image">
+    <p style="
+        max-width: 650px;
+        margin: auto;
+        line-height: 1.9;
+        color: #aaa;
+        font-size: 16px;
+    ">
+        I am passionate about education, technology,
+        creativity and continuous growth. From teaching
+        English to exploring artificial intelligence,
+        I believe in learning, building and creating
+        meaningful work. My journey brings together
+        knowledge, entrepreneurship and creative expression.
+    </p>
+</section>
+
+ 
+<section id="creative" style="
+    padding: 85px 22px;
+    background: #090909;
+    color: #eee9df;
+    text-align: center;
+">
+    <div style="
+        color: #b18a43;
+        letter-spacing: 4px;
+        font-size: 12px;
+        margin-bottom: 18px;
+    ">THE CREATIVE UNIVERSE</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 34px;
+        font-weight: normal;
+        color: #e6d4ae;
+        margin-bottom: 15px;
+    ">Beyond Ordinary Expression</h2>
+
+    <p style="
+        color: #999;
+        line-height: 1.8;
+        margin-bottom: 35px;
+    ">
+        Music · Poetry · Rhythm · Imagination
+    </p>
+
+    <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+        max-width: 850px;
+        margin: auto;
+        text-align: left;
+    ">
+
+        <div style="border: 1px solid #514329; padding: 25px;">
+            <div style="color:#b18a43; font-size:12px;">01 / MUSIC</div>
+            <h3 style="color:#e6d4ae; font-family:Georgia; font-size:23px;">
+                AI Music
+            </h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Original lyrics, AI-assisted vocals and music experiments.
+            </p>
+            <p style="color:#c9a45c; font-size:13px;">
+                Featured: ए भन न प्रिया
+            </p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 25px;">
+            <div style="color:#b18a43; font-size:12px;">02 / WORDS</div>
+            <h3 style="color:#e6d4ae; font-family:Georgia; font-size:23px;">
+                Poetry & Writing
+            </h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Nepali poetry, reflections and literary expressions.
+            </p>
+            <p style="color:#c9a45c; font-size:13px;">
+                Creative identity: Jayverse
+            </p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 25px;">
+            <div style="color:#b18a43; font-size:12px;">03 / RHYTHM</div>
+            <h3 style="color:#e6d4ae; font-family:Georgia; font-size:23px;">
+                Rap & Audio
+            </h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Rap writing, recording and independent audio projects.
+            </p>
+            <p style="color:#c9a45c; font-size:13px;">
+                Featured: Extreme Downfall
+            </p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 25px;">
+            <div style="color:#b18a43; font-size:12px;">04 / MELODY</div>
+            <h3 style="color:#e6d4ae; font-family:Georgia; font-size:23px;">
+                Guitar & Instrumentals
+            </h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Guitar practice, melodies and instrumental exploration.
+            </p>
+            <p style="color:#c9a45c; font-size:13px;">
+                A space for musical creativity
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects" style="
+    padding: 85px 22px;
+    background: #0d0c0a;
+    color: #eee9df;
+    text-align: center;
+">
+
+    <div style="
+        color: #b18a43;
+        letter-spacing: 4px;
+        font-size: 12px;
+        margin-bottom: 18px;
+    ">SELECTED WORKS</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 36px;
+        color: #e6d4ae;
+        font-weight: normal;
+    ">Projects & Creations</h2>
+
+    <p style="
+        color: #999;
+        line-height: 1.8;
+        margin-bottom: 35px;
+    ">
+        A collection of ideas transformed into creative work.
+    </p>
+
+    <div style="
+        max-width: 750px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 18px;
+        text-align: left;
+    ">
+
+        <div style="border: 1px solid #514329; padding: 24px;">
+            <p style="color:#b18a43;">MUSIC RELEASE / 01</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:24px;">
+                Extreme Downfall
+            </h3>
+            <p style="color:#aaa;line-height:1.8;">
+                An independent rap project built around lyrical expression and music.
+            </p>
+            <p style="color:#c9a45c;">Lyrics & Performance: JD</p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 24px;">
+            <p style="color:#b18a43;">AI MUSIC / 02</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:24px;">
+                ए भन न प्रिया
+            </h3>
+            <p style="color:#aaa;line-height:1.8;">
+                A Nepali music project featuring original lyrics and AI-assisted music.
+            </p>
+            <p style="color:#c9a45c;">Lyrics: Jay Prasad Dhakal</p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 24px;">
+            <p style="color:#b18a43;">LITERATURE / 03</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:24px;">
+                Jayverse
+            </h3>
+            <p style="color:#aaa;line-height:1.8;">
+                A personal creative space for Nepali poetry, reflections and writing.
+            </p>
+            <p style="color:#c9a45c;">Poetry & Writing</p>
+        </div>
+
+        <div style="border: 1px solid #514329; padding: 24px;">
+            <p style="color:#b18a43;">DIGITAL / 04</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:24px;">
+                Mr. Dhakal Portfolio
+            </h3>
+            <p style="color:#aaa;line-height:1.8;">
+                A personal digital identity connecting education, technology and creativity.
+            </p>
+            <p style="color:#c9a45c;">Personal Web Project</p>
+        </div>
+
+    </div>
+</section>
+     
+<section id="skills" style="
+    padding: 85px 22px;
+    background: #090909;
+    color: #eee9df;
+    text-align: center;
+">
+
+    <div style="
+        color: #b18a43;
+        letter-spacing: 4px;
+        font-size: 12px;
+        margin-bottom: 18px;
+    ">WHAT I BRING</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 36px;
+        color: #e6d4ae;
+        font-weight: normal;
+        margin-bottom: 15px;
+    ">Skills & Expertise</h2>
+
+    <p style="
+        color: #999;
+        line-height: 1.8;
+        margin-bottom: 35px;
+    ">
+        Knowledge, creativity and a commitment to continuous growth.
+    </p>
+
+    <div style="
+        max-width: 750px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+        text-align: left;
+    ">
+      
+
+        <div style="border:1px solid #514329;padding:24px;">
+            <p style="color:#b18a43;">01 / EDUCATION</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:23px;">
+                Teaching & Communication
+            </h3>
+            <p style="color:#aaa;line-height:1.9;">
+                IELTS Teaching<br>
+                English Communication<br>
+                Learning Support
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329;padding:24px;">
+            <p style="color:#b18a43;">02 / TECHNOLOGY</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:23px;">
+                AI & Development
+            </h3>
+            <p style="color:#aaa;line-height:1.9;">
+                AI Tools Exploration<br>
+                Python Learning<br>
+                AI Agent Development
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329;padding:24px;">
+            <p style="color:#b18a43;">03 / DIGITAL</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:23px;">
+                Digital Creativity
+            </h3>
+            <p style="color:#aaa;line-height:1.9;">
+                Content Creation<br>
+                Video Editing<br>
+                Digital Projects
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329;padding:24px;">
+            <p style="color:#b18a43;">04 / CREATION</p>
+            <h3 style="font-family:Georgia;color:#e6d4ae;font-size:23px;">
+                Creative Arts
+            </h3>
+            <p style="color:#aaa;line-height:1.9;">
+                Nepali Poetry<br>
+                Rap Writing<br>
+                Guitar & Music
+            </p>
+        </div>
+
+    </div>
+</section>
+  h
+<section id="journey" style="
+    padding: 85px 25px;
+    background: #080808;
+    color: #eee9df;
+    text-align: center;
+">
+    <div style="
+        color: #c9a45c;
+        letter-spacing: 4px;
+        margin-bottom: 18px;
+    ">MY JOURNEY</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 36px;
+        margin-bottom: 45px;
+    ">The Journey of Becoming</h2>
+
+    <div style="
+        max-width: 700px;
+        margin: auto;
+        text-align: left;
+        border-left: 2px solid #c9a45c;
+        padding-left: 25px;
+    ">
+
+        <div style="margin-bottom: 35px;">
+            <div style="color:#c9a45c; letter-spacing:2px;">
+                CHAPTER 01
+            </div>
+            <h3>Education & Learning</h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Building knowledge, improving communication
+                and developing a strong foundation for the future.
+            </p>
+        </div>
+
+        <div style="margin-bottom: 35px;">
+            <div style="color:#c9a45c; letter-spacing:2px;">
+                CHAPTER 02
+            </div>
+            <h3>Teaching & Communication</h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Exploring education through IELTS teaching,
+                English communication and helping learners grow.
+            </p>
+        </div>
+
+        <div style="margin-bottom: 35px;">
+            <div style="color:#c9a45c; letter-spacing:2px;">
+                CHAPTER 03
+            </div>
+            <h3>AI & Technology</h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Learning Python, exploring artificial intelligence
+                and developing skills in AI agent creation.
+            </p>
+        </div>
+
+        <div>
+            <div style="color:#c9a45c; letter-spacing:2px;">
+                CHAPTER 04
+            </div>
+            <h3>Building My Own Future</h3>
+            <p style="color:#aaa; line-height:1.8;">
+                Working towards international freelancing,
+                entrepreneurship and meaningful digital projects.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="achievements" style="
+    padding: 85px 25px;
+    background: #0b0b0b;
+    color: #eee9df;
+    text-align: center;
+">
+    <div style="
+        color: #c9a45c;
+        letter-spacing: 4px;
+        margin-bottom: 18px;
+    ">MILESTONES</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 36px;
+        margin-bottom: 20px;
+    ">Achievements & Recognition</h2>
+
+    <p style="
+        max-width: 600px;
+        margin: 0 auto 40px;
+        color: #999;
+        line-height: 1.8;
+    ">
+        Every milestone represents a step forward.
+        This space is dedicated to learning, progress
+        and meaningful accomplishments.
+    </p>
+
+    <div style="
+        max-width: 750px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 18px;
+    ">
+
+        <div style="border:1px solid #514329; padding:25px;">
+            <div style="color:#c9a45c; font-size:28px;">01</div>
+            <h3>Education</h3>
+            <p style="color:#999; line-height:1.7;">
+                Academic milestones and learning achievements.
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329; padding:25px;">
+            <div style="color:#c9a45c; font-size:28px;">02</div>
+            <h3>Teaching</h3>
+            <p style="color:#999; line-height:1.7;">
+                IELTS teaching experience and communication skills.
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329; padding:25px;">
+            <div style="color:#c9a45c; font-size:28px;">03</div>
+            <h3>Technology</h3>
+            <p style="color:#999; line-height:1.7;">
+                AI learning, Python practice and digital projects.
+            </p>
+        </div>
+
+        <div style="border:1px solid #514329; padding:25px;">
+            <div style="color:#c9a45c; font-size:28px;">04</div>
+            <h3>Creative Work</h3>
+            <p style="color:#999; line-height:1.7;">
+                Poetry, music, rap and content creation.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="jayverse-poetry" style="
+    padding: 90px 22px;
+    background: #090909;
+    color: #eee9df;
+    text-align: center;
+">
+
+    <div style="
+        color: #c9a45c;
+        letter-spacing: 5px;
+        font-size: 12px;
+        margin-bottom: 18px;
+    ">A WORLD OF WORDS</div>
+
+    <h2 style="
+        font-family: Georgia, serif;
+        font-size: 38px;
+        font-weight: normal;
+        margin-bottom: 12px;
+    ">Jayverse</h2>
+
+    <p style="
+        color: #888;
+        font-family: Georgia, serif;
+        font-style: italic;
+        margin-bottom: 50px;
+    ">Some feelings find their home in words.</p>
+
+    <div style="
+        max-width: 680px;
+        margin: 0 auto 28px;
+        padding: 35px 25px;
+        border: 1px solid #59482c;
+        background: linear-gradient(145deg, #15130f, #090909);
+        text-align: left;
+    ">
+        <div style="
+            color: #c9a45c;
+            letter-spacing: 3px;
+            font-size: 11px;
+            margin-bottom: 22px;
+        ">01 / गाउँ र सहर</div>
+
+        <p style="
+            font-family: Georgia, serif;
+            font-size: 19px;
+            line-height: 2.1;
+            color: #e6dfd2;
+        ">
+            सहरमा महल भेटिए तर न्यानो आँगन भेटिएन,<br>
+            आफूसँग छलकपट भए तर स्वच्छ मन भेटिएन।<br><br>
+
+            यहाँ सम्बन्ध त धेरै छन् तर गाउँको जस्तो कहाँ हुन्थ्यो र,<br>
+            बच्चाको भावना बुझ्ने अरूको मन आफ्नै माउको जस्तो कहाँ हुन्थ्यो र।
+        </p>
+
+        <div style="
+            color: #c9a45c;
+            font-size: 12px;
+            margin-top: 25px;
+            letter-spacing: 2px;
+        ">— MR. DHAKAL</div>
+    </div>
+
+    <div style="
+        max-width: 680px;
+        margin: auto;
+        padding: 35px 25px;
+        border: 1px solid #59482c;
+        background: linear-gradient(145deg, #15130f, #090909);
+        text-align: left;
+    ">
+        <div style="
+            color: #c9a45c;
+            letter-spacing: 3px;
+            font-size: 11px;
+            margin-bottom: 22px;
+        ">02 / प्रेमको पूर्णता</div>
+
+        <p style="
+            font-family: Georgia, serif;
+            font-size: 20px;
+            line-height: 2.1;
+            color: #e6dfd2;
+        ">
+            प्रेम तब पूर्ण हुन्छ,<br>
+            जब मन कसैलाई पाउनुभन्दा धेरै<br>
+            उसलाई खुसी देख्न<br>
+            प्रार्थना गर्न थाल्छ।
+        </p>
+
+        <div style="
+            color: #c9a45c;
+            font-size: 12px;
+            margin-top: 25px;
+            letter-spacing: 2px;
+        ">— MR. DHAKAL</div>
+    </div>
+
+    <p style="
+        margin-top: 45px;
+        color: #777;
+        font-family: Georgia, serif;
+        font-style: italic;
+        letter-spacing: 1px;
+    ">Written from the heart. Preserved in Jayverse.</p>
+
+</section>
+
+<!-- JAYVERSE: POETRY 03 TO 08 -->
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">03 / अस्तित्व</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">आफ्नै खोजीमा</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+अरूको नजरमा सफल बन्न खोज्दा,<br>
+आफ्नै नजरबाट टाढा पुगेछु,<br>
+संसारलाई चिन्ने यात्रामा,<br>
+आफैँलाई चिन्न बिर्सिएछु।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">04 / समय</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">बदलिँदो समय</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+हिजोका आफ्ना आज अपरिचित भए,<br>
+परिस्थितिका अर्थ पनि परिवर्तन भए,<br>
+समय उही थियो, बाटो उही थियो,<br>
+केवल मानिसका प्राथमिकता फेरिए।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">05 / मानवता</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">मानिस हुनुको अर्थ</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+ठूलो हुनु पद र पैसाले होइन,<br>
+सानो मनलाई सम्मान गर्न सक्नुमा छ,<br>
+मन्दिरमा दीप बाल्नु धर्म होला,<br>
+तर कसैको जीवनमा उज्यालो बन्नु कर्म हो।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">06 / मौनता</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">मौनको भाषा</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+मौन छु भन्दैमा भावना शून्य हुँदैन,<br>
+शान्त छु भन्दैमा मनमा प्रश्न हुँदैन,<br>
+कहिलेकाहीँ नबोल्नु नै उत्तर हुन्छ,<br>
+हरेक सत्यलाई आवाजको आवश्यकता हुँदैन।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">07 / आध्यात्मिकता</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">प्रार्थनाको अर्थ</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+माग्नु मात्रै प्रार्थना होइन रहेछ,<br>
+स्वीकार्नु पनि एउटा साधना रहेछ,<br>
+जे प्राप्त भयो त्यसमा कृतज्ञ हुनु,<br>
+सायद शान्तिको पहिलो परिभाषा रहेछ।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<div style="max-width:680px;margin:28px auto;padding:30px 24px;border:1px solid #59482c;background:linear-gradient(145deg,#15130f,#090909);text-align:left;">
+<div style="color:#c9a45c;letter-spacing:3px;font-size:11px;">08 / सपना</div>
+<h3 style="font-family:Georgia,serif;font-size:25px;font-weight:normal;">अधुरो यात्राको सुन्दरता</h3>
+<p style="font-family:Georgia,serif;font-size:19px;line-height:2.1;color:#e6dfd2;">
+गन्तव्य भेटिनु मात्रै उपलब्धि होइन,<br>
+यात्रामा आफूलाई बदल्नु पनि कला हो,<br>
+अधुरा सपनाले नै सिकाउँछन्,<br>
+पूर्णताको खोजी पनि एउटा यात्रा हो।
+</p>
+<div style="color:#c9a45c;font-size:12px;">— MR. DHAKAL</div>
+</div>
+
+<section id="contact" style="
+    padding:90px 22px;
+    background:#080808;
+    color:#eee9df;
+    text-align:center;
+">
+    <div style="
+        color:#c9a45c;
+        letter-spacing:5px;
+        font-size:12px;
+        margin-bottom:18px;
+    ">LET'S CONNECT</div>
+
+    <h2 style="
+        font-family:Georgia,serif;
+        font-size:38px;
+        font-weight:normal;
+        margin-bottom:20px;
+    ">Every Connection Begins Somewhere.</h2>
+
+    <p style="
+        max-width:550px;
+        margin:0 auto 40px;
+        color:#999;
+        line-height:1.9;
+    ">
+        Open to meaningful conversations, creative
+        collaborations, educational opportunities
+        and digital projects.
+    </p>
+
+    <div style="
+        max-width:500px;
+        margin:auto;
+        border:1px solid #59482c;
+        padding:30px 22px;
+        background:#11100d;
+    ">
+        <h3 style="
+            color:#c9a45c;
+            font-family:Georgia,serif;
+            font-weight:normal;
+            font-size:25px;
+        ">Mr. Dhakal</h3>
+
+        <p style="color:#aaa;line-height:1.8;">
+            Education | Technology | Creativity
+        </p>
+
+        <a href="mailto:jayprasaddhakal36@gmail.com" style="
+            display:inline-block;
+            margin-top:20px;
+            padding:13px 28px;
+            border:1px solid #c9a45c;
+            color:#c9a45c;
+            text-decoration:none;
+            letter-spacing:2px;
+            font-size:12px;
+        ">SEND AN EMAIL</a>
+    </div>
+
+    <p style="
+        margin-top:45px;
+        color:#777;
+        font-family:Georgia,serif;
+        font-style:italic;
+    ">
+        Building ideas. Creating meaning. Leaving a mark.
+    </p>
+</section>
+
+<div class="bottom">
+    EST. IN PROGRESS · BUILT WITH PURPOSE
+</div>
+
+</body>
+</html>
+
+
+<
